@@ -99,7 +99,19 @@ walmart-retail-sales-analysis/
 ├── images/
 └── reports/
 ```
+## Data Visualizations
 
+### 1. Weekly Sales Distribution
+![Sales Distribution](images/sales_distribution.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 3. Top 10 Stores by Total Sales
+![Store Performance](images/store_performance.png)
+
+### 4. Top 10 Departments by Total Sales
+![Department Analysis](images/department_analysis.png)
 ## Kaggle Notebook
 
 [View the original Kaggle Notebook](https://www.kaggle.com/code/mohammedeitta/retail-sales-analysis-python-exploratory-data)
